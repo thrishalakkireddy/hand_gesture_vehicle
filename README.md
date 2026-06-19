@@ -147,7 +147,7 @@ ESP32-Gesture-Controlled-Vehicle/
 
 ## Author
 
-**Rahul Kuntrapakam**
+**LakkiReddy Thrisha**
 
 Electronics and Communication Engineering  
 Embedded Systems | IoT | Firmware Development | PCB Design
